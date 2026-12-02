@@ -1,0 +1,8 @@
+{
+  "name": "NexusPOS Enterprise",
+  "description": "Offline-first desktop POS store business manager with inventory, sales tracking, customer receipts, shift reports, and automated local backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
